@@ -2,6 +2,8 @@ The results of the prediction have not been good. Here are some ideas how to imp
 
 ## Suggestions copied from the article:
 
+original implementation instructions and suggestions below are from: https://machinelearningmastery.com/text-generation-lstm-recurrent-neural-networks-python-keras/
+
 > 10 Extension Ideas to Improve the Model
 Below are 10 ideas that may further improve the model that you could experiment with are:
 > 
