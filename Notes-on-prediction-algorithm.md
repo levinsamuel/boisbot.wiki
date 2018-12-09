@@ -22,3 +22,7 @@ Below are 10 ideas that may further improve the model that you could experiment 
 ## Try word-based prediction
 
 Try the most common words and predict those only.
+
+## Tweets may not be enough data, try SBNation articles also
+
+https://www.sbnation.com/authors/jon-bois
